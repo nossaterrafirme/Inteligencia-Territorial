@@ -1,0 +1,8 @@
+{
+  "name": "Unkarya | Inteligência Territorial",
+  "description": "Monitoramento socioambiental e inteligência fundiária na Amazônia Legal brasileira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
